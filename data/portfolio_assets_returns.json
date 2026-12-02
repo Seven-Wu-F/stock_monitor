@@ -1,5 +1,5 @@
 {
-  "analysis_date": "2026-12-01T10:51:57.076274",
+  "analysis_date": "2026-12-02T17:26:24.594607",
   "portfolio_returns": {
     "CASH": {
       "current_price": 1.0,
@@ -15,42 +15,42 @@
       }
     },
     "MSFT_2027-06-17_330_CALL": {
-      "current_price": 176.18,
-      "total_value": 17618.0,
+      "current_price": 162.5,
+      "total_value": 16250.0,
       "asset_type": "option",
       "returns": {
-        "previous_trading_day": null,
-        "week_to_date": 0.0,
+        "previous_trading_day": 0.0,
+        "week_to_date": -7.76,
         "month_to_date": null,
         "year_to_date": null,
-        "past_30_trading_days": -18.89,
+        "past_30_trading_days": -25.18,
         "past_250_trading_days": null
       }
     },
     "NVDA_2027-06-17_145_CALL": {
-      "current_price": 27.5,
-      "total_value": 5500.0,
+      "current_price": 26.0,
+      "total_value": 5200.0,
       "asset_type": "option",
       "returns": {
-        "previous_trading_day": 0.0,
-        "week_to_date": 1.85,
-        "month_to_date": 0.0,
-        "year_to_date": -59.44,
-        "past_30_trading_days": -64.54,
-        "past_250_trading_days": -55.89
+        "previous_trading_day": -9.25,
+        "week_to_date": -3.7,
+        "month_to_date": -5.45,
+        "year_to_date": -61.65,
+        "past_30_trading_days": -66.47,
+        "past_250_trading_days": -59.75
       }
     },
     "TSLA": {
-      "current_price": 414.86,
-      "total_value": 41486.0,
+      "current_price": 422.41,
+      "total_value": 42241.0,
       "asset_type": "stock",
       "returns": {
-        "previous_trading_day": 0.27,
-        "week_to_date": 3.72,
-        "month_to_date": 0.27,
-        "year_to_date": -7.75,
-        "past_30_trading_days": 16.95,
-        "past_250_trading_days": -3.55
+        "previous_trading_day": -0.48,
+        "week_to_date": 5.6,
+        "month_to_date": 2.1,
+        "year_to_date": -6.07,
+        "past_30_trading_days": 19.08,
+        "past_250_trading_days": -1.59
       }
     }
   }
