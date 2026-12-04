@@ -1,5 +1,5 @@
 {
-  "analysis_date": "2026-12-03T21:32:34.956434",
+  "analysis_date": "2026-12-04T11:02:38.638089",
   "portfolio_returns": {
     "CASH": {
       "current_price": 1.0,
@@ -32,25 +32,25 @@
       "total_value": 5098.0,
       "asset_type": "option",
       "returns": {
-        "previous_trading_day": -1.96,
+        "previous_trading_day": 0.0,
         "week_to_date": -5.59,
         "month_to_date": -7.31,
         "year_to_date": -62.4,
-        "past_30_trading_days": -67.13,
+        "past_30_trading_days": -66.92,
         "past_250_trading_days": -59.83
       }
     },
     "TSLA": {
-      "current_price": 424.76,
-      "total_value": 42476.0,
+      "current_price": 415.88,
+      "total_value": 41588.06,
       "asset_type": "stock",
       "returns": {
-        "previous_trading_day": 0.04,
-        "week_to_date": 6.19,
-        "month_to_date": 2.67,
-        "year_to_date": -5.55,
-        "past_30_trading_days": 15.41,
-        "past_250_trading_days": -4.92
+        "previous_trading_day": -2.09,
+        "week_to_date": 3.97,
+        "month_to_date": 0.52,
+        "year_to_date": -7.52,
+        "past_30_trading_days": 11.28,
+        "past_250_trading_days": -8.5
       }
     }
   }
