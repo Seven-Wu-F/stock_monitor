@@ -1,5 +1,5 @@
 {
-  "analysis_date": "2026-12-10T10:22:38.530137",
+  "analysis_date": "2026-12-11T11:34:01.993465",
   "portfolio_returns": {
     "CASH": {
       "current_price": 1.0,
@@ -15,42 +15,42 @@
       }
     },
     "MSFT_2027-06-17_330_CALL": {
-      "current_price": 151.3,
-      "total_value": 15130.0,
+      "current_price": 127.78,
+      "total_value": 12778.0,
       "asset_type": "option",
       "returns": {
-        "previous_trading_day": -0.0,
-        "week_to_date": 12.25,
+        "previous_trading_day": 0.0,
+        "week_to_date": -5.2,
         "month_to_date": null,
         "year_to_date": null,
-        "past_30_trading_days": null,
+        "past_30_trading_days": -40.44,
         "past_250_trading_days": null
       }
     },
     "NVDA_2027-06-17_145_CALL": {
-      "current_price": 16.96,
-      "total_value": 3392.0,
+      "current_price": 13.5,
+      "total_value": 2700.0,
       "asset_type": "option",
       "returns": {
         "previous_trading_day": 0.0,
-        "week_to_date": -12.44,
-        "month_to_date": -38.33,
-        "year_to_date": -74.99,
-        "past_30_trading_days": -78.58,
-        "past_250_trading_days": -74.07
+        "week_to_date": -30.3,
+        "month_to_date": -50.91,
+        "year_to_date": -80.09,
+        "past_30_trading_days": -83.12,
+        "past_250_trading_days": -77.87
       }
     },
     "TSLA": {
-      "current_price": 350.3,
-      "total_value": 35030.0,
+      "current_price": 347.22,
+      "total_value": 34722.0,
       "asset_type": "stock",
       "returns": {
-        "previous_trading_day": 0.37,
-        "week_to_date": -14.7,
-        "month_to_date": -15.33,
-        "year_to_date": -22.11,
-        "past_30_trading_days": -10.55,
-        "past_250_trading_days": -22.41
+        "previous_trading_day": -0.19,
+        "week_to_date": -15.45,
+        "month_to_date": -16.08,
+        "year_to_date": -22.79,
+        "past_30_trading_days": -14.78,
+        "past_250_trading_days": -22.3
       }
     }
   }
