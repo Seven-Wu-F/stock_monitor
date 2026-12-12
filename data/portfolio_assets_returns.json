@@ -1,5 +1,5 @@
 {
-  "analysis_date": "2026-12-11T11:34:01.993465",
+  "analysis_date": "2026-12-12T11:51:22.301866",
   "portfolio_returns": {
     "CASH": {
       "current_price": 1.0,
@@ -28,29 +28,29 @@
       }
     },
     "NVDA_2027-06-17_145_CALL": {
-      "current_price": 13.5,
-      "total_value": 2700.0,
+      "current_price": 14.13,
+      "total_value": 2826.0,
       "asset_type": "option",
       "returns": {
-        "previous_trading_day": 0.0,
-        "week_to_date": -30.3,
-        "month_to_date": -50.91,
-        "year_to_date": -80.09,
-        "past_30_trading_days": -83.12,
-        "past_250_trading_days": -77.87
+        "previous_trading_day": 4.67,
+        "week_to_date": -27.05,
+        "month_to_date": -48.62,
+        "year_to_date": -79.16,
+        "past_30_trading_days": -82.34,
+        "past_250_trading_days": -76.83
       }
     },
     "TSLA": {
-      "current_price": 347.22,
-      "total_value": 34722.0,
+      "current_price": 349.17,
+      "total_value": 34917.0,
       "asset_type": "stock",
       "returns": {
-        "previous_trading_day": -0.19,
-        "week_to_date": -15.45,
-        "month_to_date": -16.08,
-        "year_to_date": -22.79,
-        "past_30_trading_days": -14.78,
-        "past_250_trading_days": -22.3
+        "previous_trading_day": 0.37,
+        "week_to_date": -14.97,
+        "month_to_date": -15.6,
+        "year_to_date": -22.36,
+        "past_30_trading_days": -14.31,
+        "past_250_trading_days": -21.87
       }
     }
   }
