@@ -1,5 +1,5 @@
 {
-  "analysis_date": "2026-12-12T11:51:22.301866",
+  "analysis_date": "2026-12-15T16:00:57.016507",
   "portfolio_returns": {
     "CASH": {
       "current_price": 1.0,
@@ -15,42 +15,42 @@
       }
     },
     "MSFT_2027-06-17_330_CALL": {
-      "current_price": 127.78,
-      "total_value": 12778.0,
+      "current_price": 116.3,
+      "total_value": 11630.0,
       "asset_type": "option",
       "returns": {
-        "previous_trading_day": 0.0,
-        "week_to_date": -5.2,
+        "previous_trading_day": -0.0,
+        "week_to_date": -8.98,
         "month_to_date": null,
         "year_to_date": null,
-        "past_30_trading_days": -40.44,
+        "past_30_trading_days": -42.0,
         "past_250_trading_days": null
       }
     },
     "NVDA_2027-06-17_145_CALL": {
-      "current_price": 14.13,
-      "total_value": 2826.0,
+      "current_price": 10.95,
+      "total_value": 2190.0,
       "asset_type": "option",
       "returns": {
-        "previous_trading_day": 4.67,
-        "week_to_date": -27.05,
-        "month_to_date": -48.62,
-        "year_to_date": -79.16,
-        "past_30_trading_days": -82.34,
-        "past_250_trading_days": -76.83
+        "previous_trading_day": -11.55,
+        "week_to_date": -22.51,
+        "month_to_date": -60.18,
+        "year_to_date": -83.85,
+        "past_30_trading_days": -83.37,
+        "past_250_trading_days": -81.66
       }
     },
     "TSLA": {
-      "current_price": 349.17,
-      "total_value": 34917.0,
+      "current_price": 367.54,
+      "total_value": 36754.0,
       "asset_type": "stock",
       "returns": {
-        "previous_trading_day": 0.37,
-        "week_to_date": -14.97,
-        "month_to_date": -15.6,
-        "year_to_date": -22.36,
-        "past_30_trading_days": -14.31,
-        "past_250_trading_days": -21.87
+        "previous_trading_day": 1.37,
+        "week_to_date": 5.26,
+        "month_to_date": -11.16,
+        "year_to_date": -18.27,
+        "past_30_trading_days": -8.07,
+        "past_250_trading_days": -22.67
       }
     }
   }
