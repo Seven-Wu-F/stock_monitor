@@ -1,5 +1,5 @@
 {
-  "analysis_date": "2026-12-19T01:15:53.696920",
+  "analysis_date": "2026-12-22T03:19:33.483828",
   "portfolio_returns": {
     "CASH": {
       "current_price": 1.0,
@@ -15,41 +15,41 @@
       }
     },
     "MSFT_2027-06-17_330_CALL": {
-      "current_price": 131.05,
-      "total_value": 13105.0,
+      "current_price": 144.53,
+      "total_value": 14453.0,
       "asset_type": "option",
       "returns": {
-        "previous_trading_day": 3.6,
-        "week_to_date": 2.56,
+        "previous_trading_day": 10.29,
+        "week_to_date": 10.29,
         "month_to_date": null,
         "year_to_date": null,
-        "past_30_trading_days": null,
-        "past_250_trading_days": -23.55
+        "past_30_trading_days": -33.24,
+        "past_250_trading_days": -15.69
       }
     },
     "NVDA_2027-06-17_145_CALL": {
-      "current_price": 19.5,
-      "total_value": 3900.0,
+      "current_price": 18.57,
+      "total_value": 3714.0,
       "asset_type": "option",
       "returns": {
-        "previous_trading_day": 5.98,
-        "week_to_date": 38.0,
-        "month_to_date": -29.09,
-        "year_to_date": -71.24,
-        "past_30_trading_days": -70.55,
-        "past_250_trading_days": -65.72
+        "previous_trading_day": -4.77,
+        "week_to_date": -4.77,
+        "month_to_date": -32.47,
+        "year_to_date": -72.61,
+        "past_30_trading_days": -65.72,
+        "past_250_trading_days": -69.58
       }
     },
     "TSLA": {
-      "current_price": 393.33,
-      "total_value": 39333.0,
+      "current_price": 391.54,
+      "total_value": 39154.0,
       "asset_type": "stock",
       "returns": {
-        "previous_trading_day": 4.6,
-        "week_to_date": 12.65,
-        "month_to_date": -4.93,
-        "year_to_date": -12.54,
-        "past_30_trading_days": -1.3,
+        "previous_trading_day": -0.46,
+        "week_to_date": -0.46,
+        "month_to_date": -5.36,
+        "year_to_date": -12.94,
+        "past_30_trading_days": 9.3,
         "past_250_trading_days": -18.63
       }
     }
