@@ -1,5 +1,5 @@
 {
-  "analysis_date": "2026-12-24T02:35:35.567957",
+  "analysis_date": "2026-12-25T02:32:23.866885",
   "portfolio_returns": {
     "CASH": {
       "current_price": 1.0,
@@ -15,42 +15,42 @@
       }
     },
     "MSFT_2027-06-17_330_CALL": {
-      "current_price": 139.27,
-      "total_value": 13927.0,
+      "current_price": 147.12,
+      "total_value": 14712.0,
       "asset_type": "option",
       "returns": {
-        "previous_trading_day": -0.0,
-        "week_to_date": 6.27,
+        "previous_trading_day": 5.64,
+        "week_to_date": 12.26,
         "month_to_date": null,
         "year_to_date": null,
-        "past_30_trading_days": -35.67,
+        "past_30_trading_days": -32.05,
         "past_250_trading_days": null
       }
     },
     "NVDA_2027-06-17_145_CALL": {
-      "current_price": 18.55,
-      "total_value": 3710.0,
+      "current_price": 18.57,
+      "total_value": 3714.0,
       "asset_type": "option",
       "returns": {
-        "previous_trading_day": 20.06,
-        "week_to_date": -4.87,
-        "month_to_date": -32.55,
-        "year_to_date": -72.64,
-        "past_30_trading_days": -65.76,
-        "past_250_trading_days": -72.72
+        "previous_trading_day": 9.88,
+        "week_to_date": -4.77,
+        "month_to_date": -32.47,
+        "year_to_date": -72.61,
+        "past_30_trading_days": -60.41,
+        "past_250_trading_days": -72.69
       }
     },
     "TSLA": {
-      "current_price": 394.02,
-      "total_value": 39402.0,
+      "current_price": 393.52,
+      "total_value": 39352.0,
       "asset_type": "stock",
       "returns": {
-        "previous_trading_day": 0.47,
-        "week_to_date": 0.18,
-        "month_to_date": -4.76,
-        "year_to_date": -12.39,
-        "past_30_trading_days": 9.99,
-        "past_250_trading_days": -18.85
+        "previous_trading_day": -0.13,
+        "week_to_date": 0.05,
+        "month_to_date": -4.88,
+        "year_to_date": -12.5,
+        "past_30_trading_days": 4.09,
+        "past_250_trading_days": -18.93
       }
     }
   }
